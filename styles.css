@@ -1,0 +1,27 @@
+/* Background for the whole page */
+body {
+    background-color: #f0f8ff; /* light blue background */
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Heading styling */
+h1 {
+    color: darkblue;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+/* Paragraph styling */
+p {
+    color: #333333;
+    margin: 15px;
+    padding: 5px;
+}
+
+/* Image styling */
+img {
+    width: 300px;
+    display: flex;
+    margin: 0 auto;
+}
